@@ -1,0 +1,10 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: backstage-test-1760729866
+  annotations:
+    github.com/project-slug: sf34gsd/backstage-test-1760729866
+spec:
+  type: service
+  lifecycle: development
+  owner: platform-team
